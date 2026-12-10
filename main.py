@@ -4,6 +4,11 @@
 Writes a single short DIY recipe that recreates the Dior Sauvage scent
 at home from its public notes to /output/entry.txt.
 Standard library only.
+
+This script is a tiny one-shot writer: it holds the finished recipe text
+as a constant, creates the output folder if needed, and saves that text
+unchanged to a file. Nothing is computed or fetched at run time — the
+program just delivers the pre-written recipe so it can be submitted.
 """
 
 import os
